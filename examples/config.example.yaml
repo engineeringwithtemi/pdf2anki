@@ -1,0 +1,20 @@
+# PDF to Anki Configuration File
+
+# Core paths (relative to this config file or absolute)
+working_dir: "."
+pdf_file: "your-book.pdf"
+# chapters_file: "chapters.json"  # Optional - auto-created if not specified
+output_dir: "output"
+
+# Generation settings
+system_prompt_file: "system_prompt.md"
+cards_per_chapter: 20 # Maximum 30
+
+# Output settings
+output:
+  format: "apkg"
+  parent_deck_name: "Your Book Name"
+  tags:
+    - your-tag
+    - another-tag
+  include_page_refs: true
